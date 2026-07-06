@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Elite Physique | Personal Training</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/style.css"/>
+  <script type="module" src="/navigation.js"></script>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+
+<!-- Mobile Navigation Drawer -->
+<div id="mobile-drawer" class="fixed inset-0 z-[1000] hidden opacity-0 transition-opacity duration-300">
+  <div class="drawer-backdrop absolute inset-0 bg-black/85 backdrop-blur-sm"></div>
+  <div class="drawer-panel absolute right-0 top-0 bottom-0 w-80 bg-surface-container border-l border-white/10 p-8 flex flex-col justify-between transform translate-x-full transition-transform duration-300">
+    <div class="space-y-8">
+      <div class="flex justify-between items-center">
+        <h2 class="font-headline-md text-headline-md text-primary tracking-tighter">ELITE PHYSIQUE</h2>
+        <button id="close-drawer" class="text-on-surface hover:text-primary transition-colors">
+          <span class="material-symbols-outlined text-2xl">close</span>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-6 font-label-caps text-label-caps text-lg">
+        <a href="index.html">HOME</a>
+        <a href="schedule.html">SCHEDULE</a>
+        <a href="memberships.html">MEMBERSHIPS</a>
+        <a href="training.html">TRAINING</a>
+      </nav>
+    </div>
+    <div>
+      <button class="w-full bg-primary text-on-primary font-label-caps text-label-caps py-4 tracking-widest hover:brightness-110 transition-all">
+        JOIN NOW
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-background border-b border-white/10 h-20">
+  <div class="flex justify-between items-center h-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+    <div class="flex items-center gap-4 cursor-pointer active:opacity-80 mobile-menu-trigger">
+      <span class="material-symbols-outlined text-primary">menu</span>
+      <h1 class="font-headline-lg text-headline-lg tracking-tighter text-primary">ELITE PHYSIQUE</h1>
+    </div>
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="index.html">HOME</a>
+      <a href="schedule.html">SCHEDULE</a>
+      <a href="memberships.html">MEMBERSHIPS</a>
+      <a href="training.html">TRAINING</a>
+    </nav>
+    <button class="bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 hover:brightness-110 transition-all cursor-pointer active:opacity-80">JOIN NOW</button>
+  </div>
+</header>
+
+<main>
+  <!-- Hero Section -->
+  <section class="relative min-h-[530px] flex flex-col justify-center items-center text-center hero-gradient px-margin-mobile">
+    <div class="max-w-4xl mx-auto space-y-6">
+      <p class="font-label-caps text-label-caps text-primary tracking-[0.3em] uppercase">Private Instruction</p>
+      <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg leading-tight">MASTER YOUR <span class="text-primary italic">POTENTIAL</span></h2>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Elite results require elite guidance. Our masters of physiology curate bespoke transformations designed for the most demanding lifestyles.</p>
+    </div>
+  </section>
+
+  <!-- Coaches Grid Section -->
+  <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+    <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+      <div class="space-y-2">
+        <h3 class="font-headline-lg text-headline-lg">THE PERFORMANCE ARCHITECTS</h3>
+        <p class="text-on-surface-variant">World-class expertise. Zero compromises.</p>
+      </div>
+      <div class="flex gap-4">
+        <span class="font-label-caps text-label-caps px-4 py-2 bg-surface-container-high text-primary border border-primary/20 rounded-full">ALL SPECIALTIES</span>
+        <span class="font-label-caps text-label-caps px-4 py-2 text-on-surface-variant hover:text-primary cursor-pointer transition-colors">HYPERTROPHY</span>
+        <span class="font-label-caps text-label-caps px-4 py-2 text-on-surface-variant hover:text-primary cursor-pointer transition-colors">MOBILITY</span>
+      </div>
+    </div>
+
+    <!-- Bento Coach Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+      <!-- Coach 1: Large Featured -->
+      <div class="md:col-span-8 group relative overflow-hidden bento-card aspect-video md:aspect-[16/9]">
+        <div class="absolute inset-0 bg-cover bg-center grayscale brightness-75 group-hover:scale-105 transition-transform duration-700" data-alt="A high-contrast black and white portrait of a muscular male fitness coach..." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDEephCuDiyF8bUT8CtmvJHoGO2DfUJ4c1YnyJ5GDD2cOEXfsBaUcHFQtAHB7b1X2eFBVHMJMQ7pFXPylTy05XWZaHCf57cW3r-7D9vmHK_CWegqc0-MgUNf4wFe0tI1W034vDUldUvriJCfnNd_kSuxpp-1VYKSy993UVvXe_30gf7xqT8Iv9JMMpUi2kbOIQ8Kkegmc7UjlzXeFqi2298oDRt4SGs2RzT-DQBiLeeirde5BQdAwKLT8RR6TUrrkfDP5jaRyK1Yo')"></div>
+        <div class="absolute inset-0 coach-card-overlay flex flex-col justify-end p-8">
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="font-label-caps text-[10px] px-3 py-1 bg-primary text-on-primary rounded-full">HYPERTROPHY</span>
+            <span class="font-label-caps text-[10px] px-3 py-1 bg-surface-container-highest text-white rounded-full">CONTEST PREP</span>
+          </div>
+          <h4 class="font-display-lg text-headline-lg text-white mb-2">MARCUS VANCE</h4>
+          <p class="text-on-surface-variant max-w-md mb-6 font-body-md">15+ years of transformational expertise. Specializing in high-performance muscle architecture for executives.</p>
+          <button class="w-fit flex items-center gap-3 font-label-caps text-label-caps text-primary border border-primary/40 px-6 py-3 hover:bg-primary hover:text-on-primary transition-all">
+            BOOK A CONSULTATION <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Coach 2: Vertical Secondary -->
+      <div class="md:col-span-4 group relative overflow-hidden bento-card min-h-[400px]">
+        <div class="absolute inset-0 bg-cover bg-center grayscale brightness-50 group-hover:scale-105 transition-transform duration-700" data-alt="A professional high-contrast grayscale headshot..." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAIlMyEsMSjG7Fh_V_PeuHNJGjtTJeTjHwTCUqoX6ghtY4qA6PXBi_VScEOeNlmD668HCXThYHYy_L7RuuxNv9QHU8MOrSV4X0qVB1QYxmpJfdc3g13lhLs46zuY0Om4nU_36Bjd8m8m15iLMrhM8OVNxgoO-WODi0nc4x6w1PtZBQ39OaoSTP9_fYV7HfugpTpJPTa-Q75IsyoLP0E8KPvI3jREkjpr9tOE5tnmI9hwiOVOo9vtNCl6fYqWo0qGpMFcCvA9nKV2qM')"></div>
+        <div class="absolute inset-0 coach-card-overlay flex flex-col justify-end p-8">
+          <span class="font-label-caps text-[10px] px-3 py-1 bg-surface-container-highest text-white rounded-full w-fit mb-4">MOBILITY</span>
+          <h4 class="font-headline-lg text-headline-lg text-white mb-2">ELENA RIVAS</h4>
+          <p class="text-on-surface-variant mb-6 font-body-md">Corrective movement specialist focused on longevity and injury prevention.</p>
+          <button class="w-full flex justify-center items-center gap-3 font-label-caps text-label-caps text-primary border border-primary/40 px-6 py-3 hover:bg-primary hover:text-on-primary transition-all">
+            BOOK A CONSULTATION
+          </button>
+        </div>
+      </div>
+
+      <!-- Coach 3: Horizontal Secondary -->
+      <div class="md:col-span-5 group relative overflow-hidden bento-card aspect-square md:aspect-auto">
+        <div class="absolute inset-0 bg-cover bg-center grayscale brightness-50 group-hover:scale-105 transition-transform duration-700" data-alt="Close-up high-contrast monochrome photography..." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDAZgjngEQM9KrRWUK7myg7wLG1XlYznCFzhY-zWaOx7qk_nAmniAjRKpRW6YLcWLflJQzjvvfJWwfXGd2KJTj3GiRdebfZTT41s9D4EpWFTRHxuGi5sjAztHEQJH4MmjTKAd3vzl-zA1rweJdEcVH46wv5hIDy33Mv-PRiJfkvrUtF_Favzyk8GlnZmkjYVZaWOsoeJLnju0s_sr5-_Z7iojeNVaN36ZB9ovzZ-9q101Ra_fOu7XLopNM0aKyiKEMa0O8qjuNv59I')"></div>
+        <div class="absolute inset-0 coach-card-overlay flex flex-col justify-end p-8">
+          <span class="font-label-caps text-[10px] px-3 py-1 bg-surface-container-highest text-white rounded-full w-fit mb-4">POWERLIFTING</span>
+          <h4 class="font-headline-lg text-headline-lg text-white mb-2">JULIAN KANE</h4>
+          <button class="w-fit flex items-center gap-2 font-label-caps text-label-caps text-primary hover:underline">
+            CONSULTATION <span class="material-symbols-outlined text-sm">north_east</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Coach 4: Horizontal Secondary -->
+      <div class="md:col-span-7 group relative overflow-hidden bento-card min-h-[300px]">
+        <div class="absolute inset-0 bg-cover bg-center grayscale brightness-50 group-hover:scale-105 transition-transform duration-700" data-alt="Action-oriented high-contrast black and white shot..." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAxfGkt9PoE7tIAVjGT_xTEVjxLwd9l5ilIeWxpQI5yTdeRH6eb--NvMks55WZqT985P1rwfx9cf_SH1wdafuz-rrE9PbieigaG27mo7QpY95WtQ7Avsk7L8QM-l6Yae1RdVwwUIz6VuBEtHgE2OJerSosnMpcEpcyjMBIkpi4ulMf0B0hOvWp8_2Y8__Mllt01IkRZ9A4Z3QI7n8GyAgHya06Fr5O1g7HJR9NSb8vX9p-qvUfMlUYwYo11IxN0Ty9AbZ-mpwmw-Yg')"></div>
+        <div class="absolute inset-0 coach-card-overlay flex flex-col justify-end p-8">
+          <div class="flex justify-between items-end">
+            <div>
+              <span class="font-label-caps text-[10px] px-3 py-1 bg-surface-container-highest text-white rounded-full w-fit mb-4">BIO-MECHANICS</span>
+              <h4 class="font-headline-lg text-headline-lg text-white">DR. SARAH CHENG</h4>
+            </div>
+            <button class="font-label-caps text-label-caps text-primary border-b border-primary/40 pb-1 hover:border-primary transition-all">
+              VIEW PROFILE
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Program Philosophy (Atmospheric) -->
+  <section class="bg-surface-container-lowest py-24 border-y border-white/5 relative overflow-hidden">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+      <div class="space-y-8">
+        <h3 class="font-display-lg text-headline-lg leading-tight md:text-5xl uppercase">The Private <br/><span class="text-primary">Standard</span></h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+          <div class="space-y-3">
+            <span class="material-symbols-outlined text-primary text-4xl">verified</span>
+            <h5 class="font-label-caps text-label-caps">INDIVIDUALIZED</h5>
+            <p class="text-on-surface-variant font-body-md">Data-driven programs mapped to your unique biological profile and goals.</p>
+          </div>
+          <div class="space-y-3">
+            <span class="material-symbols-outlined text-primary text-4xl">monitoring</span>
+            <h5 class="font-label-caps text-label-caps">PROGRESSIVE</h5>
+            <p class="text-on-surface-variant font-body-md">Continuous assessment ensuring peak performance is never static.</p>
+          </div>
+        </div>
+      </div>
+      <div class="aspect-square border border-white/10 p-4 bg-background relative">
+        <div class="w-full h-full bg-cover bg-center grayscale brightness-75" data-alt="A cinematic, low-angle shot of a high-end personal training session..." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBQV3B52apr0UZxIBWh839Lm0dLnV4J3MmqwLhyycyV1bZ7ZyhzsLkXZR20pibBTmeDs059nL5-iNHttAl33zDI0HJ6C50Sis5F2aOKJA6AVOLfQYuioA5yjaU3nCbNWIZ73W987vHwcOrSauEaZvXcewQniYusO0RMXoveIcoznOWswqN3JdOZHHzTgfE6jnCOx6RyVYzf3jnsp5cuoWutZDJrh1kJxeDa831I0uLg9qHoSiryeJaxdYr5jtNm8ZQ3iB3KCRPUq9c')"></div>
+        <div class="absolute -bottom-6 -left-6 bg-primary p-8 hidden md:block">
+          <p class="font-display-lg text-4xl text-on-primary font-bold">98%</p>
+          <p class="font-label-caps text-[10px] text-on-primary">CLIENT RETENTION</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="py-section-gap px-margin-mobile text-center">
+    <div class="max-w-2xl mx-auto space-y-8">
+      <h3 class="font-headline-lg text-headline-lg uppercase">Secure Your Place</h3>
+      <p class="text-on-surface-variant font-body-lg">Our roster of elite coaches maintains limited availability to ensure uncompromising focus on every member.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <button class="bg-primary text-on-primary font-label-caps text-label-caps px-10 py-5 rounded hover:opacity-90 transition-all">START TRANSFORMATION</button>
+        <button class="border border-white/20 text-white font-label-caps text-label-caps px-10 py-5 rounded hover:bg-white/5 transition-all">VIEW PRICING</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="w-full py-16 border-t border-white/10 bg-surface-container-lowest">
+  <div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-8">
+    <div class="space-y-4 text-center md:text-left">
+      <h2 class="font-headline-md text-headline-md text-primary tracking-tighter">ELITE PHYSIQUE</h2>
+      <p class="font-label-caps text-[10px] text-on-surface-variant">© 2024 ELITE PHYSIQUE PERFORMANCE. ALL RIGHTS RESERVED.</p>
+    </div>
+    <div class="flex flex-wrap justify-center gap-8 text-on-surface-variant">
+      <a class="font-label-caps text-label-caps hover:text-white inline-block transition-transform hover:-translate-y-1" href="#">Privacy Policy</a>
+      <a class="font-label-caps text-label-caps hover:text-white inline-block transition-transform hover:-translate-y-1" href="#">Terms of Service</a>
+      <a class="font-label-caps text-label-caps hover:text-white inline-block transition-transform hover:-translate-y-1" href="#">Member Portal</a>
+      <a class="font-label-caps text-label-caps hover:text-white inline-block transition-transform hover:-translate-y-1" href="#">Careers</a>
+    </div>
+    <div class="flex gap-4">
+      <div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary cursor-pointer transition-all">
+        <span class="material-symbols-outlined text-lg">public</span>
+      </div>
+      <div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary cursor-pointer transition-all">
+        <span class="material-symbols-outlined text-lg">mail</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

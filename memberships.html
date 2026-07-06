@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Membership Tiers | ELITE PHYSIQUE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/style.css"/>
+  <script type="module" src="/navigation.js"></script>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+
+<!-- Mobile Navigation Drawer -->
+<div id="mobile-drawer" class="fixed inset-0 z-[1000] hidden opacity-0 transition-opacity duration-300">
+  <div class="drawer-backdrop absolute inset-0 bg-black/85 backdrop-blur-sm"></div>
+  <div class="drawer-panel absolute right-0 top-0 bottom-0 w-80 bg-surface-container border-l border-white/10 p-8 flex flex-col justify-between transform translate-x-full transition-transform duration-300">
+    <div class="space-y-8">
+      <div class="flex justify-between items-center">
+        <h2 class="font-headline-md text-headline-md text-primary tracking-tighter">ELITE PHYSIQUE</h2>
+        <button id="close-drawer" class="text-on-surface hover:text-primary transition-colors">
+          <span class="material-symbols-outlined text-2xl">close</span>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-6 font-label-caps text-label-caps text-lg">
+        <a href="index.html">HOME</a>
+        <a href="schedule.html">SCHEDULE</a>
+        <a href="memberships.html">MEMBERSHIPS</a>
+        <a href="training.html">TRAINING</a>
+      </nav>
+    </div>
+    <div>
+      <button class="w-full bg-primary text-on-primary font-label-caps text-label-caps py-4 tracking-widest hover:brightness-110 transition-all">
+        JOIN NOW
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-background border-b border-white/10 h-20">
+  <div class="flex justify-between items-center h-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+    <div class="flex items-center gap-4 cursor-pointer active:opacity-80 mobile-menu-trigger">
+      <span class="material-symbols-outlined text-primary">menu</span>
+      <span class="font-headline-lg text-headline-lg tracking-tighter text-primary uppercase">ELITE PHYSIQUE</span>
+    </div>
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="index.html">HOME</a>
+      <a href="schedule.html">SCHEDULE</a>
+      <a href="memberships.html">MEMBERSHIPS</a>
+      <a href="training.html">TRAINING</a>
+    </nav>
+    <button class="bg-primary text-on-primary px-8 py-3 font-label-caps text-label-caps tracking-widest hover:brightness-110 transition-all active:scale-95 uppercase">
+      JOIN NOW
+    </button>
+  </div>
+</header>
+
+<main class="relative">
+  <!-- Hero Background Shader/Atmosphere -->
+  <div class="absolute inset-0 -z-10 h-[707px] overflow-hidden opacity-30">
+    <div class="absolute inset-0 bg-gradient-to-b from-primary/10 to-transparent"></div>
+    <div class="absolute -top-1/2 -left-1/4 w-[150%] h-[150%] bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-surface-container-high/20 via-transparent to-transparent"></div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-24 pb-16 text-center">
+    <h4 class="font-label-caps text-label-caps text-primary mb-4 uppercase">Investment in Excellence</h4>
+    <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6 max-w-3xl mx-auto uppercase">Choose Your <span class="text-primary">Legacy</span></h1>
+    <p class="text-on-surface-variant max-w-xl mx-auto text-lg mb-12">
+      Join an exclusive community dedicated to the pursuit of physical perfection. Our tiers are designed for those who demand the absolute best in training, recovery, and environment.
+    </p>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pb-section-gap">
+    <div class="grid md:grid-cols-2 gap-gutter max-w-5xl mx-auto items-stretch">
+      <!-- Premium Plan -->
+      <div class="premium-gradient border border-white/10 p-12 flex flex-col relative group hover:border-white/20 transition-all duration-500">
+        <div class="mb-10">
+          <span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.3em]">Tier One</span>
+          <h2 class="font-headline-lg text-headline-lg mt-2 mb-6 uppercase tracking-wider">Premium</h2>
+          <div class="flex items-baseline gap-1">
+            <span class="font-display-lg text-headline-lg text-on-background">$</span>
+            <span class="font-display-lg text-5xl text-on-background">250</span>
+            <span class="text-on-surface-variant font-label-caps text-label-caps uppercase">/Month</span>
+          </div>
+        </div>
+        <div class="space-y-6 mb-12 flex-grow">
+          <div class="flex items-center gap-4 text-on-surface">
+            <span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+            <span class="font-body-md text-body-md">Elite Strength Floor Access</span>
+          </div>
+          <div class="flex items-center gap-4 text-on-surface">
+            <span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+            <span class="font-body-md text-body-md">Standard Locker Facilities</span>
+          </div>
+          <div class="flex items-center gap-4 text-on-surface">
+            <span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+            <span class="font-body-md text-body-md">Complimentary Towel Service</span>
+          </div>
+          <div class="flex items-center gap-4 text-on-surface opacity-50">
+            <span class="material-symbols-outlined text-sm">block</span>
+            <span class="font-body-md text-body-md">Personal Training</span>
+          </div>
+          <div class="flex items-center gap-4 text-on-surface opacity-50">
+            <span class="material-symbols-outlined text-sm">block</span>
+            <span class="font-body-md text-body-md">Luxury Spa Access</span>
+          </div>
+        </div>
+        <button class="w-full border border-white/20 py-5 font-label-caps text-label-caps uppercase tracking-widest hover:bg-white/5 transition-all">
+          Select Premium
+        </button>
+      </div>
+
+      <!-- Elite Plan (Featured) -->
+      <div class="elite-gradient border-2 border-primary p-12 flex flex-col relative group gold-glow overflow-hidden">
+        <!-- Shimmer effect -->
+        <div class="absolute inset-0 shimmer pointer-events-none"></div>
+        <div class="absolute top-0 right-0 bg-primary text-on-primary px-6 py-2 font-label-caps text-[10px] uppercase tracking-widest">
+          Most Prestigious
+        </div>
+        <div class="mb-10 relative z-10">
+          <span class="font-label-caps text-label-caps text-primary uppercase tracking-[0.3em]">Tier Two</span>
+          <h2 class="font-headline-lg text-headline-lg mt-2 mb-6 uppercase tracking-wider text-primary">Elite</h2>
+          <div class="flex items-baseline gap-1">
+            <span class="font-display-lg text-headline-lg text-primary">$</span>
+            <span class="font-display-lg text-5xl text-primary">550</span>
+            <span class="text-on-surface-variant font-label-caps text-label-caps uppercase">/Month</span>
+          </div>
+        </div>
+        <div class="space-y-6 mb-12 flex-grow relative z-10">
+          <div class="flex items-center gap-4 text-on-surface">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">stars</span>
+            <span class="font-body-md text-body-md font-semibold">24/7 Concierge Access</span>
+          </div>
+          <div class="flex items-center gap-4 text-on-surface">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">stars</span>
+            <span class="font-body-md text-body-md font-semibold">4 Weekly Personal Training Sessions</span>
+          </div>
+          <div class="flex items-center gap-4 text-on-surface">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">stars</span>
+            <span class="font-body-md text-body-md font-semibold">Unlimited Luxury Spa & Sauna</span>
+          </div>
+          <div class="flex items-center gap-4 text-on-surface">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">stars</span>
+            <span class="font-body-md text-body-md font-semibold">Private Executive Locker Suite</span>
+          </div>
+          <div class="flex items-center gap-4 text-on-surface">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">stars</span>
+            <span class="font-body-md text-body-md font-semibold">Nutrition & Bio-hacking Protocol</span>
+          </div>
+        </div>
+        <button class="w-full bg-primary text-on-primary py-5 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 shadow-lg relative z-10">
+          Apply for Elite Membership
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contextual Image Grid (Bento Style) -->
+  <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pb-section-gap">
+    <h3 class="font-label-caps text-label-caps text-center mb-16 uppercase tracking-[0.4em]">The Experience</h3>
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-[700px]">
+      <div class="md:col-span-8 h-full relative group overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A moody, high-contrast interior..." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAxW3fUc3fBVvX9pw2ekVVCOkX6UzGXjtiX3jNICIGXDQfDpAJq25m9alJ_7Wc0tb03ubhR8rUhfGnYwC7CRLAxoIOK52d02YBKZO2Nf74ZxcbpmRg1n4jJRrg_YG5MIEIQRw5r-grC-rivpDkACiN2woJEn8S2DgBCFm-aiTGFO_-5gOmAfXY_s7hqNeu98LX3RnNgZpy0kTlvwyBG22ZlSoVFsTuLKqCsZ0oCWP23POsQNzBtZLIjjaOwSf11CGdPQvAb2Z6XLps')"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60"></div>
+        <div class="absolute bottom-8 left-8">
+          <span class="font-label-caps text-label-caps text-primary uppercase">Main Floor</span>
+          <h4 class="font-headline-md text-headline-md uppercase">The Strength Sanctuary</h4>
+        </div>
+      </div>
+      <div class="md:col-span-4 grid grid-rows-2 gap-6">
+        <div class="relative group overflow-hidden">
+          <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A close-up of a high-end luxury spa area..." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBVq_ADRDxvBioglvEBIRZimh_T6mTMK7zK2m-GvWTO9__QcawMuVWXvLM3fa2a64vpWnIWYRSzeoQEZloV08YMUo1tgvg_nw-q9uA4__wGkmWZKZBAnJCdHNvyWiucCdoMiPe-W44fzzPWQJsz6NFV_DE1X_gqLIPHtFm_tN0lHaPXkGKYJtKuQR4bQPhDTMmaiT2iIhGOKLPmlXeqQQFtbPz5Pb2vBLFX4VPWfL-M5gx4sXwPyKjjQtoLpqP2hqTLKSdeE02wDZg')"></div>
+          <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+          <div class="absolute bottom-6 left-6">
+            <h4 class="font-label-caps text-label-caps uppercase">Recovery Spa</h4>
+          </div>
+        </div>
+        <div class="relative group overflow-hidden">
+          <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A private personal training session..." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCid52KglQ0iTsJMHpJI6Ha0i-lRiZWQ2rok5T1CbzML5Ij0Xex5Utp8_TU5a8aaZCdY-mbuSWc-8Ue1XA1dJd-saaDdjXo4koUqJXG_49_P1zwmZvkYDN1MCJEoUhMZM2GNIn5f0N-wKWMFC574AIF4rW1egFBhrwhB50CoeTirytsRZ4AMBn2qNLJ_Ah0KSb9LYeI5asb2szRvmbtBA8YENgt80YNAbL6B2UeZkLp_ereSrAT7LXtaQzmUno-NBgaK2fShDt9Eeo')"></div>
+          <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+          <div class="absolute bottom-6 left-6">
+            <h4 class="font-label-caps text-label-caps uppercase">Private Coaching</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="bg-surface-container-lowest py-24 border-y border-white/5">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+      <h2 class="font-headline-lg text-headline-lg mb-8 uppercase tracking-widest">Ready to Begin?</h2>
+      <p class="text-on-surface-variant mb-12 max-w-lg mx-auto uppercase tracking-tighter">Schedule a private tour of our facility and meet our master trainers.</p>
+      <div class="flex flex-col md:flex-row justify-center gap-6">
+        <button class="bg-primary text-on-primary px-12 py-5 font-label-caps text-label-caps uppercase tracking-[0.2em] hover:brightness-110 transition-all">Book Consultation</button>
+        <button class="border border-white/20 text-on-background px-12 py-5 font-label-caps text-label-caps uppercase tracking-[0.2em] hover:bg-white/5 transition-all">Inquire About Group Rates</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="w-full py-16 bg-surface-container-lowest border-t border-white/10">
+  <div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-8">
+    <div class="flex flex-col items-center md:items-start gap-4">
+      <span class="font-headline-md text-headline-md text-primary uppercase">ELITE PHYSIQUE</span>
+      <p class="font-body-md text-body-md text-on-surface-variant">© 2024 ELITE PHYSIQUE PERFORMANCE. ALL RIGHTS RESERVED.</p>
+    </div>
+    <div class="flex flex-wrap justify-center gap-x-12 gap-y-4">
+      <a class="font-body-md text-body-md text-on-surface-variant hover:text-white inline-block transition-transform hover:-translate-y-1" href="#">Privacy Policy</a>
+      <a class="font-body-md text-body-md text-on-surface-variant hover:text-white inline-block transition-transform hover:-translate-y-1" href="#">Terms of Service</a>
+      <a class="font-body-md text-body-md text-on-surface-variant hover:text-white inline-block transition-transform hover:-translate-y-1" href="#">Member Portal</a>
+      <a class="font-body-md text-body-md text-on-surface-variant hover:text-white inline-block transition-transform hover:-translate-y-1" href="#">Careers</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Smooth scroll reveal for membership cards
+  document.addEventListener('DOMContentLoaded', () => {
+    const cards = document.querySelectorAll('.premium-gradient, .elite-gradient');
+    cards.forEach((card, index) => {
+      card.style.opacity = '0';
+      card.style.transform = 'translateY(20px)';
+      setTimeout(() => {
+        card.style.transition = 'all 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
+        card.style.opacity = '1';
+        card.style.transform = 'translateY(0)';
+      }, 200 * index);
+    });
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Montserrat:wght@100..900&display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(30, 32, 32, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .gold-glow {
+            box-shadow: 0 0 20px rgba(242, 202, 80, 0.15);
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0d0f0f;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333535;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f2ca50;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#313030",
+                        "surface-container-low": "#1a1c1c",
+                        "on-surface-variant": "#d0c5af",
+                        "surface-container-high": "#282a2b",
+                        "surface-container-highest": "#333535",
+                        "background": "#121414",
+                        "primary": "#f2ca50",
+                        "on-primary": "#3c2f00",
+                        "surface": "#121414",
+                        "on-background": "#e2e2e2",
+                        "surface-container-lowest": "#0d0f0f",
+                        "on-surface": "#e2e2e2",
+                        "outline": "#99907c",
+                        "secondary-container": "#4a4949"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                        "margin-desktop": "80px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Montserrat"],
+                        "label-caps": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "headline-md": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.2em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-background border-b border-white/10 z-50">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer active:opacity-80">menu</span>
+<span class="font-headline-lg text-headline-lg tracking-tighter text-primary">ELITE PHYSIQUE</span>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Home</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-caps text-label-caps" href="#">Schedule</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Memberships</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Training</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-caps text-label-caps hover:brightness-110 transition-all cursor-pointer active:opacity-80">JOIN NOW</button>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<!-- Hero Section -->
+<section class="mb-16">
+<h1 class="font-display-lg text-display-lg mb-4 uppercase tracking-tight">Weekly <span class="text-primary">Disciplines</span></h1>
+<p class="max-w-2xl text-on-surface-variant font-body-md">Curated performance sessions designed for the elite. Select your discipline and reserve your space in the private studio.</p>
+</section>
+<!-- Discipline Filter Chips -->
+<div class="flex flex-wrap gap-3 mb-12">
+<button class="px-4 py-2 bg-primary text-on-primary font-label-caps text-label-caps rounded-full transition-all">ALL SESSIONS</button>
+<button class="px-4 py-2 bg-surface-container-highest text-on-surface-variant hover:text-primary font-label-caps text-label-caps rounded-full transition-all border border-white/5">YOGA</button>
+<button class="px-4 py-2 bg-surface-container-highest text-on-surface-variant hover:text-primary font-label-caps text-label-caps rounded-full transition-all border border-white/5">HIIT</button>
+<button class="px-4 py-2 bg-surface-container-highest text-on-surface-variant hover:text-primary font-label-caps text-label-caps rounded-full transition-all border border-white/5">STRENGTH</button>
+</div>
+<!-- Schedule Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-7 gap-px bg-white/5 border border-white/5 overflow-hidden rounded-lg">
+<!-- Day Column: Monday -->
+<div class="bg-surface-container-lowest min-h-[600px] flex flex-col">
+<div class="p-4 border-b border-white/5 bg-surface-container-low">
+<span class="font-label-caps text-label-caps text-primary">MON</span>
+<span class="block text-on-surface font-headline-md text-headline-md">12</span>
+</div>
+<div class="flex-1 p-3 space-y-4">
+<!-- Active Session -->
+<div class="glass-card p-4 relative overflow-hidden group gold-glow border-l-4 border-primary">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-primary">06:00 AM</span>
+<span class="px-2 py-0.5 bg-secondary-container text-primary text-[10px] font-bold rounded uppercase">Strength</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-white mb-1">Power Foundations</h4>
+<p class="text-on-surface-variant text-sm mb-3">Coach Julian</p>
+<div class="flex items-center gap-1">
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<span class="text-[10px] text-on-surface-variant ml-2 font-label-caps">HIGH INTENSITY</span>
+</div>
+</div>
+<div class="glass-card p-4 relative overflow-hidden group hover:bg-surface-container-high transition-colors">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">09:30 AM</span>
+<span class="px-2 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold rounded uppercase">Yoga</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-white mb-1">Vinyasa Flow</h4>
+<p class="text-on-surface-variant text-sm mb-3">Coach Elena</p>
+<div class="flex items-center gap-1">
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-white/20 rounded-full"></div>
+<div class="h-1 w-4 bg-white/20 rounded-full"></div>
+<span class="text-[10px] text-on-surface-variant ml-2 font-label-caps">LOW INTENSITY</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Day Column: Tuesday -->
+<div class="bg-surface-container-lowest min-h-[600px] flex flex-col">
+<div class="p-4 border-b border-white/5 bg-surface-container-low">
+<span class="font-label-caps text-label-caps text-on-surface-variant">TUE</span>
+<span class="block text-on-surface font-headline-md text-headline-md">13</span>
+</div>
+<div class="flex-1 p-3 space-y-4">
+<div class="glass-card p-4 relative overflow-hidden group hover:bg-surface-container-high transition-colors">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">07:00 AM</span>
+<span class="px-2 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold rounded uppercase">HIIT</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-white mb-1">Metabolic Burn</h4>
+<p class="text-on-surface-variant text-sm mb-3">Coach Marcus</p>
+<div class="flex items-center gap-1">
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<span class="text-[10px] text-on-surface-variant ml-2 font-label-caps">ULTRA INTENSITY</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Day Column: Wednesday -->
+<div class="bg-surface-container-lowest min-h-[600px] flex flex-col">
+<div class="p-4 border-b border-white/5 bg-surface-container-low">
+<span class="font-label-caps text-label-caps text-on-surface-variant">WED</span>
+<span class="block text-on-surface font-headline-md text-headline-md">14</span>
+</div>
+<div class="flex-1 p-3 space-y-4">
+<div class="glass-card p-4 relative overflow-hidden group hover:bg-surface-container-high transition-colors">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">06:00 AM</span>
+<span class="px-2 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold rounded uppercase">Strength</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-white mb-1">Olympic Lifts</h4>
+<p class="text-on-surface-variant text-sm mb-3">Coach Julian</p>
+<div class="flex items-center gap-1">
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-white/20 rounded-full"></div>
+<span class="text-[10px] text-on-surface-variant ml-2 font-label-caps">MED INTENSITY</span>
+</div>
+</div>
+<div class="glass-card p-4 relative overflow-hidden group hover:bg-surface-container-high transition-colors">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">05:30 PM</span>
+<span class="px-2 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold rounded uppercase">HIIT</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-white mb-1">Afterburn Elite</h4>
+<p class="text-on-surface-variant text-sm mb-3">Coach Marcus</p>
+<div class="flex items-center gap-1">
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<span class="text-[10px] text-on-surface-variant ml-2 font-label-caps">MAX EFFORT</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Day Column: Thursday -->
+<div class="bg-surface-container-lowest min-h-[600px] flex flex-col">
+<div class="p-4 border-b border-white/5 bg-surface-container-low">
+<span class="font-label-caps text-label-caps text-on-surface-variant">THU</span>
+<span class="block text-on-surface font-headline-md text-headline-md">15</span>
+</div>
+<div class="flex-1 p-3 space-y-4">
+<!-- Another Active Example -->
+<div class="glass-card p-4 relative overflow-hidden group gold-glow border-l-4 border-primary">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-primary">08:00 AM</span>
+<span class="px-2 py-0.5 bg-secondary-container text-primary text-[10px] font-bold rounded uppercase">Strength</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-white mb-1">Hypertrophy Max</h4>
+<p class="text-on-surface-variant text-sm mb-3">Coach Sarah</p>
+<div class="flex items-center gap-1">
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-white/20 rounded-full"></div>
+<span class="text-[10px] text-on-surface-variant ml-2 font-label-caps">MED INTENSITY</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Day Column: Friday -->
+<div class="bg-surface-container-lowest min-h-[600px] flex flex-col">
+<div class="p-4 border-b border-white/5 bg-surface-container-low">
+<span class="font-label-caps text-label-caps text-on-surface-variant">FRI</span>
+<span class="block text-on-surface font-headline-md text-headline-md">16</span>
+</div>
+<div class="flex-1 p-3 space-y-4">
+<div class="glass-card p-4 relative overflow-hidden group hover:bg-surface-container-high transition-colors">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">07:00 AM</span>
+<span class="px-2 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold rounded uppercase">Yoga</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-white mb-1">Restorative Zen</h4>
+<p class="text-on-surface-variant text-sm mb-3">Coach Elena</p>
+<div class="flex items-center gap-1">
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-white/20 rounded-full"></div>
+<div class="h-1 w-4 bg-white/20 rounded-full"></div>
+<span class="text-[10px] text-on-surface-variant ml-2 font-label-caps">RECOVERY</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Day Column: Saturday -->
+<div class="bg-surface-container-lowest min-h-[600px] flex flex-col">
+<div class="p-4 border-b border-white/5 bg-surface-container-low">
+<span class="font-label-caps text-label-caps text-on-surface-variant">SAT</span>
+<span class="block text-on-surface font-headline-md text-headline-md">17</span>
+</div>
+<div class="flex-1 p-3 space-y-4">
+<div class="glass-card p-4 relative overflow-hidden group hover:bg-surface-container-high transition-colors">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">10:00 AM</span>
+<span class="px-2 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold rounded uppercase">HIIT</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-white mb-1">Weekend Warrior</h4>
+<p class="text-on-surface-variant text-sm mb-3">Coach Marcus</p>
+<div class="flex items-center gap-1">
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<div class="h-1 w-4 bg-primary rounded-full"></div>
+<span class="text-[10px] text-on-surface-variant ml-2 font-label-caps">HIGH INTENSITY</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Day Column: Sunday -->
+<div class="bg-surface-container-lowest min-h-[600px] flex flex-col">
+<div class="p-4 border-b border-white/5 bg-surface-container-low">
+<span class="font-label-caps text-label-caps text-on-surface-variant">SUN</span>
+<span class="block text-on-surface font-headline-md text-headline-md">18</span>
+</div>
+<div class="flex-1 p-3 flex items-center justify-center">
+<p class="font-label-caps text-label-caps text-outline rotate-90 whitespace-nowrap">CLUB RECOVERY DAY</p>
+</div>
+</div>
+</div>
+<!-- Featured Section (Bento Grid) -->
+<section class="mt-section-gap">
+<h2 class="font-headline-lg text-headline-lg mb-12 uppercase tracking-tight text-center">Meet Your <span class="text-primary">Performance Leads</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Coach 1 -->
+<div class="relative h-[500px] group overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A cinematic black and white portrait of a muscular fitness coach standing in a high-end gym. The lighting is dramatic and moody, highlighting muscle definition with high contrast. The coach has a disciplined expression, looking slightly off-camera. The gym background is blurred with subtle golden light bokeh, reinforcing the dark luxury aesthetic of Elite Physique gym." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCtXH2VeV7T4tLgAchxrDAjWSBgrffYLKu0EEWVOK1MHvMVPbZ4gs4JPfsTYcW1g4_pjd7nmKuGDL_DE18yu-sKuo91drt0MfwzqU1Kb3cW5IrYmY7cpi1WBx3jiQ3Ig42J9Vcgre3nKM8skttmGxth4lj46-w-L19eQaa4co2gUzdQbj1DBei6Iye-celix0BUB6PJupQurmAbL5KxNdtMig2HLeJ63IA_DBRn-eyrfpBj6ZMi_4Oo0Ai3CA6Rlvcb9XDPY0eS1qM')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-8 translate-y-12 group-hover:translate-y-0 transition-transform duration-500">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">STRENGTH SPECIALIST</span>
+<h3 class="font-headline-lg text-headline-lg text-white mb-2">JULIAN VANCE</h3>
+<p class="text-on-surface-variant font-body-md opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Ex-Olympian trainer focusing on explosive power and fundamental mechanics.</p>
+</div>
+</div>
+<!-- Coach 2 -->
+<div class="relative h-[500px] group overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A focused female yoga instructor in a serene, dark-themed studio with soft warm lighting. She is in a graceful balancing pose. The style is cinematic and high-fidelity, with a minimalist dark luxury aesthetic. The background features dark charcoal textures and a hint of a golden radial glow behind her. The mood is one of quiet power and intense focus." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuASlLws6j_77XZ9do04qjywLmn1EVZ2Re68Epy-e4Rcuwc-avWiLmo-Gn2ChW4dED39ifTZDzOK3ddFtDjlglsHluxdoBHGaujG1IZ6G_mnsfpqH48NcsbCvu5uctNTHnvv9hkLZGtWJkH-TIgoA9tJrjxXJGXLpQ3lDfk7sPxAfPb3eKsgk5ZvDGiTt24lvLuFwBw8OGXN6vnE-IHuplsQSPkTDqkWvbmiEGxbmSuiqtcH_LheoU6ZaKhvHsEkPcxunb5e9bHhpT8')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-8 translate-y-12 group-hover:translate-y-0 transition-transform duration-500">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">VINYASA LEAD</span>
+<h3 class="font-headline-lg text-headline-lg text-white mb-2">ELENA RIVAS</h3>
+<p class="text-on-surface-variant font-body-md opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Master of mobility and mind-body connection for peak athletic recovery.</p>
+</div>
+</div>
+<!-- Coach 3 -->
+<div class="relative h-[500px] group overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A high-intensity interval training coach in mid-action, sprinting on a premium treadmill in a dark, ultra-modern gym environment. The lighting is cinematic with sharp highlights on sweating skin and golden accents from the equipment indicators. The atmosphere is energetic and elite, captured with high-speed photography for a crisp, powerful look in a dark luxury setting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDFyqhcXtlxsV_XTo1xY2rS-RHCBYcAGf_JmZUJ0y6CrnejDB0prt1zMYYoKxNpr18A81RAyRb5jSPULVKmDTYW43EGI1-oX_kqBxRZGdAvob3IBJvXNnM6YWY5pNnSoJdX3rW4NrRVjv-B0QDRkl1VrK9I-ZJBVnkDN-FuKZuWNwHkGUI3NXa6c09rJA-kazx1adYNERflQCWkU2A3bqQG7fP5rfAVWqy7kzOiydSEfHPchFLJMnqlFM-7MxgzddsP8_acbkj-afU')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-8 translate-y-12 group-hover:translate-y-0 transition-transform duration-500">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">HIIT COMMANDER</span>
+<h3 class="font-headline-lg text-headline-lg text-white mb-2">MARCUS THORNE</h3>
+<p class="text-on-surface-variant font-body-md opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Specializes in metabolic conditioning and pushing the limits of human endurance.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 border-t border-white/10 bg-surface-container-lowest mt-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop max-w-container-max mx-auto gap-8">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="font-headline-md text-headline-md text-primary">ELITE PHYSIQUE</span>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs text-center md:text-left">The standard for private performance and exclusive discipline.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-white transition-colors inline-block transition-transform hover:-translate-y-1" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-white transition-colors inline-block transition-transform hover:-translate-y-1" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-white transition-colors inline-block transition-transform hover:-translate-y-1" href="#">Member Portal</a>
+</div>
+<div class="text-on-surface-variant font-body-md text-body-md">
+                © 2024 ELITE PHYSIQUE PERFORMANCE. ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+<!-- FAB for quick booking -->
+<button class="fixed bottom-10 right-10 bg-primary text-on-primary w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all z-40 group">
+<span class="material-symbols-outlined">add</span>
+<span class="absolute right-20 bg-primary text-on-primary px-4 py-2 font-label-caps text-label-caps whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">BOOK A CLASS</span>
+</button>
+<script>
+        // Simple micro-interaction for schedule cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body></html>
